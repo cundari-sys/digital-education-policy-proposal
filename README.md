@@ -2,7 +2,7 @@
 
 **Autore:** Enzo Pio Cundari  
 **Data di pubblicazione:** 28 Novembre 2026  
-**Documento ufficiale (PDF):** [Scarica la Proposta Istituzionale](docs/Proposta_Istituzionale_Enzo_Pio_Cundari.pdf)
+**Documento ufficiale (PDF):** [Scarica la Proposta Istituzionale](docs/Proposta Istituzionale - Educazione Digitale, Responsabilità Genitoriale e Innovazione Scolastica.pdf)
 
 ---
 
